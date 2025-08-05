@@ -1,0 +1,59 @@
+@use "../../../styles/_variables.scss" as *;
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  border-radius: 40rem;
+  white-space: nowrap;
+  transition: all 0.2s ease-in-out;
+
+  // Sizes
+  &--sm {
+    padding: 0.125rem 0.5rem;
+    font-size: 0.75rem;
+    line-height: 1;
+    height: 1.5rem;
+  }
+
+  &--md {
+    padding: 0.25rem 1rem;
+    font-size: 0.875rem;
+    line-height: 1;
+    height: 2rem;
+  }
+
+  &--lg {
+    padding: 0.5rem 1.5rem;
+    font-size: 1rem;
+    line-height: 1;
+    height: 2.5rem;
+  }
+
+  // Variants
+  &--primary {
+    background-color: $blue;
+    color: #fff;
+  }
+
+  &--secondary {
+    background-color: $indigo;
+    color: #fff;
+  }
+
+  &--success {
+    background-color: $green;
+    color: #fff;
+  }
+
+  &--danger {
+    background-color: $red;
+  }
+
+  &--uv {
+    background-color: $uv-index-bg;
+    color: $uv-index-text;
+    border: 1px solid $uv-index-border;
+  }
+}

@@ -1,0 +1,119 @@
+.button {
+  // Reset all default button styles
+  all: unset;
+  box-sizing: border-box;
+  
+  // Layout
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  
+  // Typography
+  white-space: nowrap;
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1;
+  
+  // Spacing
+  height: 2rem;
+  padding: 0 0.75rem;
+  
+  // Appearance
+  border-radius: 0.375rem;
+  background-color: #0f172a;
+  color: white;
+  
+  // Transitions
+  transition: all 0.2s ease-in-out;
+  
+  // Cursor
+  cursor: pointer;
+  
+  // Focus styles
+  outline: none;
+  
+  &:focus-visible {
+    outline: 2px solid transparent;
+    outline-offset: 2px;
+    box-shadow: 0 0 0 2px var(--ring-color, #3b82f6), 0 0 0 4px var(--ring-offset-color, white);
+  }
+  
+  // Hover state
+  &:hover:not(:disabled) {
+    background-color: #1e293b;
+  }
+  
+  // Disabled state
+  &:disabled {
+    pointer-events: none;
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+  
+  // SVG icon styles
+  :global(svg) {
+    pointer-events: none;
+    width: 1rem; // 16px (size-4)
+    height: 1rem; // 16px (size-4)
+    flex-shrink: 0;
+  }
+}
+
+// Variants
+.button--primary {
+  background-color: #3b82f6;
+  color: white;
+  
+  &:hover:not(:disabled) {
+    background-color: #2563eb;
+  }
+}
+
+.button--secondary {
+  background-color: #6b7280;
+  color: white;
+  
+  &:hover:not(:disabled) {
+    background-color: #4b5563;
+  }
+}
+
+.button--outline {
+  background-color: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: white;
+  
+  &:hover:not(:disabled) {
+    background-color: rgba(255, 255, 255, 0.1);
+  }
+}
+
+.button--ghost {
+  background-color: transparent;
+  border: none;
+  color: #0f172a;
+  
+  &:hover:not(:disabled) {
+    background-color: rgba(0, 0, 0, 0.1);
+  }
+}
+
+// Sizes
+.button--sm {
+  height: 1.75rem; // 28px
+  padding: 0 0.5rem;
+  font-size: 0.75rem; // 12px
+}
+
+.button--md {
+  height: 2rem; // 32px (default)
+  padding: 0 0.75rem;
+  font-size: 0.875rem; // 14px
+}
+
+.button--lg {
+  height: 2.5rem; // 40px
+  padding: 0 1rem;
+  font-size: 1rem; // 16px
+}

@@ -1,0 +1,7 @@
+@use "../../styles/_variables.scss" as *;
+
+.lastUpdated {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: $muted;
+}

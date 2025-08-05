@@ -1,0 +1,48 @@
+@use "../../../../../styles/_variables.scss" as *;
+
+.metricItem {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.125rem;
+  border-radius: 0.5rem;
+  padding: 0.5rem;
+
+  &__label {
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: $muted;
+  }
+
+  &__value {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: #000;
+  }
+
+  &--humidity {
+    background-color: $bg-blue;
+    color: $blue;
+  }
+
+  &--wind {
+    background-color: $bg-green;
+    color: $green;
+  }
+
+  &--pressure {
+    background-color: $bg-indigo;
+    color: $indigo;
+  }
+
+  &--sunrise {
+    background-color: $bg-amber;
+    color: $amber;
+  }
+
+  &--sunset {
+    background-color: $bg-red;
+    color: $red;
+  }
+}

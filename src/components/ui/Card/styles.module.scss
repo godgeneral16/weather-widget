@@ -1,0 +1,48 @@
+@use "../../../styles/_variables.scss" as *;
+
+.card {
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: all 0.2s ease-in-out;
+  user-select: none;
+  overflow: hidden;
+  max-width: 320px;
+
+  &.loading {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+
+  &__header {
+    padding: 1rem;
+    background: linear-gradient(to right, $blue, $indigo);
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+
+  &__body {
+    display: flex;
+    flex-direction: column;
+    padding: 1rem;
+    background-color: #fff;
+    color: #000;
+    gap: 1rem;
+  }
+
+  &__footer {
+    padding: 1rem;
+    background-color: #fff;
+    color: #000;
+    border-top: 1px solid $gray-bg;
+    position: relative;
+    transition: background-color 0.3s ease-in-out;
+
+    &--hasError {
+      background-color: $red;
+      color: #fff;
+    }
+  }
+}
