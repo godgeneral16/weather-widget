@@ -1,6 +1,17 @@
-# Weather Widget - Soprasteria
+# Weather Widget - Sopra Steria
 
-Welcome to the Weather Widget project for Soprasteria. This project is a simple weather widget that displays the current weather for a given location.
+Welcome to the Weather Widget project for Sopra Steria. This project is a simple weather widget that displays the current weather for a given location.
+This project is built with React, TypeScript, Vite, RTK Query, CSS Modules and SCSS, and Vitest for testing.
+
+The project is build as part of a technical assessment for Sopra Steria.
+
+## Project Structure
+
+- `src/components/ui`: Contains the UI components
+- `src/components/`: Contains all components used globally
+- `src/features/`: Contains the features of the application including the API and related components for the feature
+- `src/utils`: Contains utils functions
+- `src/assets`: Contains the assets
 
 ## Features
 
